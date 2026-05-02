@@ -1,0 +1,22 @@
+backbone:
+  model_name: swin_large_patch4_window12_384
+  pretrained: true
+  out_indices: [1, 2, 3]
+  frozen_stages: 1
+
+neck:
+  hidden_dim: 256
+  num_heads: 8
+  num_aifi_layers: 1
+
+decoder:
+  hidden_dim: 256
+  num_queries: 300
+  num_decoder_layers: 6
+  num_heads: 8
+  num_points: 4
+  dropout: 0.0
+  dn_num: 5
+
+mask_dim: 32
+mask_num_convs: 3

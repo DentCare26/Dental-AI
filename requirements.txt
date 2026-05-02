@@ -1,0 +1,39 @@
+# Core
+torch>=2.2.0
+torchvision>=0.17.0
+timm>=0.9.12
+
+# RT-DETRv2 / DETR dependencies
+transformers>=4.38.0
+einops>=0.7.0
+scipy>=1.12.0
+
+# Detection / segmentation utilities
+pycocotools>=2.0.7
+shapely>=2.0.3
+
+# Data processing
+opencv-python>=4.9.0
+Pillow>=10.2.0
+albumentations>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Config & logging
+omegaconf>=2.3.0
+hydra-core>=1.3.2
+tensorboard>=2.16.0
+wandb>=0.16.4
+tqdm>=4.66.2
+rich>=13.7.1
+
+# Evaluation
+scikit-learn>=1.4.0
+
+# Visualization
+matplotlib>=3.8.3
+seaborn>=0.13.2
+
+# Misc
+pyyaml>=6.0.1
+pytest>=8.1.0
